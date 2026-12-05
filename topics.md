@@ -59,3 +59,17 @@
 | 48 | Miguel & Kremer (2004) "Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities", *Econometrica* | 구충제 한 알이 결석을 줄였다? | 케냐 학교의 단계적 투약 | 완료 (048, 2026-11-24) |
 | 49 | Bandiera, Barankay & Rasul (2005) "Social Preferences and the Response to Incentives: Evidence from Personnel Data", *QJE* | 상대평가를 없앴더니 일을 더 잘했다? | 과일 농장 일꾼의 성과급 | 완료 (049, 2026-12-05) |
 | 50 | Jensen & Miller (2008) "Giffen Behavior and Subsistence Consumption", *AER* | 쌀값이 오르자 쌀을 더 샀다? | 중국 가난한 가구의 쌀 보조금 | 대기 |
+| 50 | Bloom, Liang, Roberts & Ying (2015) "Does Working from Home Work? Evidence from a Chinese Experiment", *QJE* | 집에서 일하면 일을 덜 할까? | 콜센터 무작위 재택근무, 성과 향상 | 대기 |
+| 51 | Chetty, Looney & Kroft (2009) "Salience and Taxation: Theory and Evidence", *AER* | 가격표에 세금을 붙였을 뿐인데 덜 팔렸다? | 세금 포함 가격표와 판매량 | 대기 |
+| 52 | Angrist (1990) "Lifetime Earnings and the Vietnam Era Draft Lottery: Evidence from Social Security Administrative Records", *AER* | 추첨 번호 하나가 평생 소득을 바꿨다? | 징병 추첨과 참전 군인의 소득 | 대기 |
+| 53 | Ashenfelter & Krueger (1994) "Estimates of the Economic Return to Schooling from a New Sample of Twins", *AER* | 학교 1년 더 다니면 얼마를 더 벌까? 쌍둥이에게 물었다 | 일란성 쌍둥이의 교육 연수 차이와 임금 차이 | 대기 |
+| 54 | Fehr & Gächter (2000) "Cooperation and Punishment in Public Goods Experiments", *AER* | 벌을 줄 수 있게 했더니 협력이 늘었다? | 공공재 게임, 처벌 유무별 기여액 추이 | 대기 |
+| 55 | Benartzi & Thaler (1995) "Myopic Loss Aversion and the Equity Premium Puzzle", *QJE* | 주식 계좌를 자주 볼수록 주식이 무서워진다? | 평가 주기와 손실 회피, 주식 프리미엄 | 대기 |
+| 56 | Malmendier & Nagel (2011) "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?", *QJE* | 젊을 때 본 주식시장이 평생 투자를 정한다? | 세대별 경험 수익률과 주식 보유 | 대기 |
+| 57 | Duflo, Hanna & Ryan (2012) "Incentives Work: Getting Teachers to Come to School", *AER* | 카메라 한 대가 교사 결근을 줄였다? | 인도 학교, 사진 인증과 결근율 | 대기 |
+| 58 | Edmans, García & Norli (2007) "Sports Sentiment and Stock Returns", *Journal of Finance* | 월드컵에서 지면 다음 날 주가도 진다? | 국가대표 탈락 다음 날 주가 수익률 | 대기 |
+| 59 | Hirshleifer & Shumway (2003) "Good Day Sunshine: Stock Returns and the Weather", *Journal of Finance* | 맑은 날엔 주가가 오른다? | 거래소 도시의 아침 일조와 수익률 | 대기 |
+| 60 | Gneezy & List (2006) "Putting Behavioral Economics to Work: Testing for Gift Exchange in Labor Markets Using Field Experiments", *Econometrica* | 시급을 올려 주면 더 열심히 일할까? | 임금 인상 효과가 몇 시간 만에 사라짐 | 대기 |
+| 61 | List (2003) "Does Market Experience Eliminate Market Anomalies?", *QJE* | 거래를 많이 해 본 사람도 내 물건에 집착할까? | 스포츠 카드 거래 경험과 소유 효과(009 후속) | 대기 |
+| 62 | Card, Mas, Moretti & Saez (2012) "Inequality at Work: The Effect of Peer Salaries on Job Satisfaction", *AER* | 동료 연봉을 알게 되면 일이 덜 즐거워진다? | 연봉 공개 후 중간값 아래·위 만족도 | 대기 |
+| 63 | Duflo & Saez (2003) "The Role of Information and Social Interactions in Retirement Plan Decisions: Evidence from a Randomized Experiment", *QJE* | 20달러 쿠폰이 동료의 연금 가입까지 바꿨다? | 설명회 초대와 같은 부서 동료의 가입 | 대기 |
