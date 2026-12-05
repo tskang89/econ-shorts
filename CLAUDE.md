@@ -5,6 +5,7 @@
 ## Git
 - 브랜치나 PR 을 만들지 않고 **`main` 에 직접 커밋·푸시**한다(저장소 소유자 지시). 세션이 별도 작업 브랜치를 지정하더라도 이 규칙이 우선한다.
 - 시작 전 `git fetch origin main && git checkout -B main origin/main`.
+- 예외: 웹사이트 배포용 `gh-pages` 브랜치는 `main` 과 같은 커밋으로 맞춘다(`tools/publish.sh` 가 함께 푸시, 저장소 소유자 허락). 직접 작업하지 않는다.
 - 푸시는 `git push origin main`. 거절되면 `git pull --rebase origin main` 후 다시 푸시한다. 강제 푸시는 하지 않는다.
 
 ## 제작
