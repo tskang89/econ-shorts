@@ -58,7 +58,7 @@
 | 47 | Mas & Moretti (2009) "Peers at Work", *AER* | 일 잘하는 동료가 오면 나도 빨라진다? | 슈퍼마켓 계산원의 속도와 시선 | 완료 (047, 2026-11-24) |
 | 48 | Miguel & Kremer (2004) "Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities", *Econometrica* | 구충제 한 알이 결석을 줄였다? | 케냐 학교의 단계적 투약 | 완료 (048, 2026-11-24) |
 | 49 | Bandiera, Barankay & Rasul (2005) "Social Preferences and the Response to Incentives: Evidence from Personnel Data", *QJE* | 상대평가를 없앴더니 일을 더 잘했다? | 과일 농장 일꾼의 성과급 | 완료 (049, 2026-12-05) |
-| 50 | Jensen & Miller (2008) "Giffen Behavior and Subsistence Consumption", *AER* | 쌀값이 오르자 쌀을 더 샀다? | 중국 가난한 가구의 쌀 보조금 | 대기 |
+| 50 | Jensen & Miller (2008) "Giffen Behavior and Subsistence Consumption", *AER* | 쌀값이 오르자 쌀을 더 샀다? | 중국 가난한 가구의 쌀 보조금 | 완료 (050, 2026-12-07) |
 | 51 | Bloom, Liang, Roberts & Ying (2015) "Does Working from Home Work? Evidence from a Chinese Experiment", *QJE* | 집에서 일하면 일을 덜 할까? | 콜센터 무작위 재택근무, 성과 향상 | 대기 |
 | 52 | Chetty, Looney & Kroft (2009) "Salience and Taxation: Theory and Evidence", *AER* | 가격표에 세금을 붙였을 뿐인데 덜 팔렸다? | 세금 포함 가격표와 판매량 | 대기 |
 | 53 | Angrist (1990) "Lifetime Earnings and the Vietnam Era Draft Lottery: Evidence from Social Security Administrative Records", *AER* | 추첨 번호 하나가 평생 소득을 바꿨다? | 징병 추첨과 참전 군인의 소득 | 대기 |
