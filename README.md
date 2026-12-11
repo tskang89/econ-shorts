@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 53편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 54편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -61,3 +61,4 @@
 | 51 | [재택근무 실험](https://tskang89.github.io/econ-shorts/#051_wfh) | Nicholas Bloom, James Liang, John Roberts & Zhichun Jenny Ying (2015), *Quarterly Journal of Economics* |
 | 52 | [가격표에 세금을 붙였더니](https://tskang89.github.io/econ-shorts/#052_salience) | Raj Chetty, Adam Looney & Kory Kroft (2009), *American Economic Review* |
 | 53 | [추첨 번호와 평생 소득](https://tskang89.github.io/econ-shorts/#053_draft) | Joshua D. Angrist (1990), *American Economic Review* |
+| 54 | [쌍둥이에게 물은 학교 1년의 값](https://tskang89.github.io/econ-shorts/#054_twins) | Orley Ashenfelter, Alan Krueger (1994), *American Economic Review* |
