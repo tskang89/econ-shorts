@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 55편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 56편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -63,3 +63,4 @@
 | 53 | [추첨 번호와 평생 소득](https://tskang89.github.io/econ-shorts/#053_draft) | Joshua D. Angrist (1990), *American Economic Review* |
 | 54 | [쌍둥이에게 물은 학교 1년의 값](https://tskang89.github.io/econ-shorts/#054_twins) | Orley Ashenfelter, Alan Krueger (1994), *American Economic Review* |
 | 55 | [벌을 줄 수 있게 했더니](https://tskang89.github.io/econ-shorts/#055_punish) | Ernst Fehr, Simon Gächter (2000), *American Economic Review* |
+| 56 | [자주 볼수록 무서운 주식](https://tskang89.github.io/econ-shorts/#056_myopic) | Shlomo Benartzi, Richard H. Thaler (1995), *Quarterly Journal of Economics* |
