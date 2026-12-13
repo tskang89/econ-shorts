@@ -65,7 +65,7 @@
 | 54 | Ashenfelter & Krueger (1994) "Estimates of the Economic Return to Schooling from a New Sample of Twins", *AER* | 학교 1년 더 다니면 얼마를 더 벌까? 쌍둥이에게 물었다 | 일란성 쌍둥이의 교육 연수 차이와 임금 차이 | 완료 (054, 2026-12-11) |
 | 55 | Fehr & Gächter (2000) "Cooperation and Punishment in Public Goods Experiments", *AER* | 벌을 줄 수 있게 했더니 협력이 늘었다? | 공공재 게임, 처벌 유무별 기여액 추이 | 완료 (055, 2026-12-12) |
 | 56 | Benartzi & Thaler (1995) "Myopic Loss Aversion and the Equity Premium Puzzle", *QJE* | 주식 계좌를 자주 볼수록 주식이 무서워진다? | 평가 주기와 손실 회피, 주식 프리미엄 | 완료 (056, 2026-12-13) |
-| 57 | Malmendier & Nagel (2011) "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?", *QJE* | 젊을 때 본 주식시장이 평생 투자를 정한다? | 세대별 경험 수익률과 주식 보유 | 대기 |
+| 57 | Malmendier & Nagel (2011) "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?", *QJE* | 젊을 때 본 주식시장이 평생 투자를 정한다? | 세대별 경험 수익률과 주식 보유 | 완료 (057, 2026-12-14) |
 | 58 | Duflo, Hanna & Ryan (2012) "Incentives Work: Getting Teachers to Come to School", *AER* | 카메라 한 대가 교사 결근을 줄였다? | 인도 학교, 사진 인증과 결근율 | 대기 |
 | 59 | Edmans, García & Norli (2007) "Sports Sentiment and Stock Returns", *Journal of Finance* | 월드컵에서 지면 다음 날 주가도 진다? | 국가대표 탈락 다음 날 주가 수익률 | 대기 |
 | 60 | Hirshleifer & Shumway (2003) "Good Day Sunshine: Stock Returns and the Weather", *Journal of Finance* | 맑은 날엔 주가가 오른다? | 거래소 도시의 아침 일조와 수익률 | 대기 |
