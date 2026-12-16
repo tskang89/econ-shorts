@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 59편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 60편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -67,3 +67,4 @@
 | 57 | [젊을 때 본 주식시장](https://tskang89.github.io/econ-shorts/#057_depression) | Ulrike Malmendier, Stefan Nagel (2011), *Quarterly Journal of Economics* |
 | 58 | [카메라 한 대와 교사 결근](https://tskang89.github.io/econ-shorts/#058_camera) | Esther Duflo, Rema Hanna, Stephen P. Ryan (2012), *American Economic Review* |
 | 59 | [월드컵에서 지면 주가도 진다](https://tskang89.github.io/econ-shorts/#059_soccer) | Alex Edmans, Diego García, Øyvind Norli (2007), *Journal of Finance* |
+| 60 | [맑은 날엔 주가가 오른다?](https://tskang89.github.io/econ-shorts/#060_sunshine) | David Hirshleifer, Tyler Shumway (2003), *Journal of Finance* |
