@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 62편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 63편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -70,3 +70,4 @@
 | 60 | [맑은 날엔 주가가 오른다?](https://tskang89.github.io/econ-shorts/#060_sunshine) | David Hirshleifer, Tyler Shumway (2003), *Journal of Finance* |
 | 61 | [시급을 올려 주면 더 열심히 할까](https://tskang89.github.io/econ-shorts/#061_gift) | Uri Gneezy, John A. List (2006), *Econometrica* |
 | 62 | [거래 고수도 내 물건에 집착할까](https://tskang89.github.io/econ-shorts/#062_cards) | John A. List (2003), *Quarterly Journal of Economics* |
+| 63 | [동료 연봉을 알면 덜 즐거워질까](https://tskang89.github.io/econ-shorts/#063_peerpay) | David Card, Alexandre Mas, Enrico Moretti, Emmanuel Saez (2012), *American Economic Review* |
