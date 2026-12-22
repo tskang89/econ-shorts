@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 65편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 66편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -73,3 +73,4 @@
 | 63 | [동료 연봉을 알면 덜 즐거워질까](https://tskang89.github.io/econ-shorts/#063_peerpay) | David Card, Alexandre Mas, Enrico Moretti, Emmanuel Saez (2012), *American Economic Review* |
 | 64 | [20달러 편지와 동료의 연금 가입](https://tskang89.github.io/econ-shorts/#064_pension) | Esther Duflo, Emmanuel Saez (2003), *Quarterly Journal of Economics* |
 | 65 | [경찰이 늘면 범죄가 줄까](https://tskang89.github.io/econ-shorts/#065_police) | Steven D. Levitt (1997), *American Economic Review* |
+| 66 | [이름이 인생을 바꿀까](https://tskang89.github.io/econ-shorts/#066_names) | Roland G. Fryer Jr., Steven D. Levitt (2004), *Quarterly Journal of Economics* |
