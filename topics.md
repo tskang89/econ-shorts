@@ -74,7 +74,11 @@
 | 63 | Card, Mas, Moretti & Saez (2012) "Inequality at Work: The Effect of Peer Salaries on Job Satisfaction", *AER* | 동료 연봉을 알게 되면 일이 덜 즐거워진다? | 연봉 공개 후 중간값 아래·위 만족도 | 완료 (063, 2026-12-20) |
 | 64 | Duflo & Saez (2003) "The Role of Information and Social Interactions in Retirement Plan Decisions: Evidence from a Randomized Experiment", *QJE* | 20달러 쿠폰이 동료의 연금 가입까지 바꿨다? | 설명회 초대와 같은 부서 동료의 가입 | 완료 (064, 2026-12-21) |
 | 65 | Levitt (1997) "Using Electoral Cycles in Police Hiring to Estimate the Effect of Police on Crime", *AER* | 경찰이 늘면 범죄가 줄까, 범죄가 많아서 경찰이 늘까? | 선거 직전 경찰 채용 증가를 이용한 인과 추정 | 완료 (065, 2026-12-22) |
-| 66 | Fryer & Levitt (2004) "The Causes and Consequences of Distinctively Black Names", *QJE* | 이름이 인생을 바꿀까? | 이름은 가정환경의 신호일 뿐, 이후 성과와의 직접 관계는 약함 | 대기 |
+| 66 | Fryer & Levitt (2004) "The Causes and Consequences of Distinctively Black Names", *QJE* | 이름이 인생을 바꿀까? | 이름은 가정환경의 신호일 뿐, 이후 성과와의 직접 관계는 약함 | 완료 (066, 2026-12-23) |
 | 67 | Ariely, Gneezy, Loewenstein & Mazar (2009) "Large Stakes and Big Mistakes", *REStud* | 상여금을 크게 주면 일을 더 잘할까? | 아주 큰 보상에서 오히려 성과 하락(인도 실험) | 대기 |
 | 68 | Charness & Gneezy (2009) "Incentives to Exercise", *Econometrica* | 운동하면 돈을 주면 습관이 생길까? | 보상 기간이 끝난 뒤에도 운동 횟수 유지 | 대기 |
 | 69 | Allcott (2011) "Social Norms and Energy Conservation", *Journal of Public Economics* | 이웃과 비교한 전기 요금 고지서가 전기를 아낄까? | 이웃 비교 고지서로 소비 감소 | 대기 |
+| 70 | Jensen (2010) "The (Perceived) Returns to Education and the Demand for Schooling", *QJE* | 공부의 대가를 알려 주기만 해도 학교를 더 다닐까? | 도미니카 공화국: 실제 학력 수익을 알려 준 학생이 학교를 더 오래 다님 | 대기 |
+| 71 | Hastings & Shapiro (2013) "Fungibility and Consumer Choice: Evidence from Commodity Price Shocks", *QJE* | 기름값이 내리면 비싼 휘발유를 넣을까? | 휘발유 값이 떨어지자 고급 휘발유로 바꾸는 비율이 소득 효과보다 훨씬 큼(심리적 회계) | 대기 |
+| 72 | Abeler, Falk, Goette & Huffman (2011) "Reference Points and Effort Provision", *AER* | 기대한 만큼에서 일을 멈출까? | 실험실 과제: 기대 수입(기준점) 근처에서 일을 그만두는 사람이 몰림 | 대기 |
+| 73 | DellaVigna & Pope (2018) "What Motivates Effort? Evidence and Expert Forecasts", *REStud* | 돈 말고 무엇이 사람을 움직일까? | 온라인 실험 18가지 보상 조건 비교, 전문가 예측과 대조 | 대기 |
