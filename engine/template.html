@@ -60,10 +60,21 @@ body.v2 #prog{top:auto;bottom:0;height:8px;z-index:6}
 body.v2 #grain,body.v2 #vig{display:block}
 .kin .w{display:inline-block;margin:0 .1em}
 img.ic{position:absolute;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35));transform-origin:50% 100%}
+/* ===== v4 스타일 (EP.style="v4"): 한 세계 + 연속 카메라 + 자연스러운 등장 ===== */
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none}
+body.v4 #world{display:block}
+#world .wl{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.l4{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-weight:700;color:#fff;letter-spacing:-.01em;
+  text-shadow:0 2px 0 rgba(0,0,0,.35),0 0 22px rgba(0,0,0,.55)}
+.l4 b{color:var(--gold);font-weight:700}
+.bk{position:absolute;border-radius:50%;pointer-events:none}
+body.v4 #shade{display:block}
+#shade{position:absolute;left:0;right:0;top:1180px;height:740px;pointer-events:none;z-index:3;display:none;
+  background:linear-gradient(180deg,rgba(6,9,16,0) 0%,rgba(6,9,16,.55) 30%,rgba(6,9,16,.82) 100%)}
 </style>
 </head>
 <body>
-<div id="stage"><canvas id="grain" width="540" height="960"></canvas><div id="vig"></div><div id="tag"></div><div id="hd"></div><div id="cap"><div class="in"></div></div><div id="prog"><div class="f"></div></div></div>
+<div id="stage"><div id="world"></div><div id="shade"></div><canvas id="grain" width="540" height="960"></canvas><div id="vig"></div><div id="tag"></div><div id="hd"></div><div id="cap"><div class="in"></div></div><div id="prog"><div class="f"></div></div></div>
 <div id="ui"><button id="pp">▶</button><span id="tm">0:00</span><input id="sk" type="range" min="0" max="1000" value="0"></div>
 <audio id="aud" preload="auto" src="@@AUDIO@@"></audio>
 <script>/*@@KATEXJS@@*/</script>
@@ -139,6 +150,44 @@ function paperCard(el,y,p){p=p||EP.paper;const c=A(el,90,y,`<div style="display:
 /* 수치가 올라가는 카운터 */
 function countTo(el,lt,a,from,to,fmt,d){el.textContent=fmt(lerp(from,to,ease((lt-a)/(d||.8))))}
 
+/* ===== v4 도우미 =====
+   world({build(layer)→w, update(w,T), cam(T)→{x,y,s}}) 로 영상 전체가 쓰는 세계를 하나 만든다(장면이 바뀌어도 이어진다).
+   층: w.layer(d) 로 깊이 d 인 층을 얻는다(1=주무대, <1 먼 배경, >1 앞쪽 흐린 물체). 카메라는 세계 좌표 (x,y)를 화면 (540,CAMY)에 둔다.
+   at("장면id", 줄번호|"end") = 그 줄이 시작하는 영상 전체 시각. camKeys(T,[{t,x,y,s,d}]) = 키마다 d초 동안 부드럽게 옮겨 간다. */
+let WORLD=null,WST=null;const CAMY=700;function world(o){WORLD=o}
+const at=(id,i)=>{const s=SC.find(s=>s.id===id);if(!s)throw new Error("no scene "+id);return s.start+(i==="end"?s.dur:i>=s.L.length?s.dur:s.L[i])};
+const sstep=x=>{x=clamp(x);return x*x*x*(x*(x*6-15)+10)};
+function camKeys(T,keys){let c={x:keys[0].x,y:keys[0].y,s:keys[0].s};
+  for(const k of keys){if(T<k.t)break;const u=sstep((T-k.t)/(k.d||1.6));c={x:lerp(c.x,k.x,u),y:lerp(c.y,k.y,u),s:lerp(c.s,k.s,u)}}return c}
+/* 등장(스프링 + 흐림→선명 + 떠오름)·퇴장: HTML 요소용. o={dy,s,blur,d,od,dx} */
+function in4(el,T,a,b,o){o=o||{};const d=o.d||.7,u=spr((T-a)/d),v=clamp((T-a)/(d*.6)),w=b!=null?1-sstep((T-b)/(o.od||.5)):1,k=Math.min(v,w);
+  const dy=o.dy==null?50:o.dy,dx=o.dx||0,s0=o.s==null?.86:o.s,bl=o.blur==null?14:o.blur,ex=b!=null&&T>b?sstep((T-b)/(o.od||.5)):0;
+  el.style.opacity=k;el.style.visibility=k<=.002?"hidden":"visible";
+  el.style.filter=`blur(${(bl*(1-v)+bl*.6*ex).toFixed(2)}px)`+(el._f||"");
+  el.style.transform=(el._c?"translate(-50%,-50%) ":"")+`translate(${(1-Math.min(u,1))*dx}px,${(1-u)*dy-ex*20}px) scale(${lerp(s0,1,u)*(1-ex*.06)})`;return k}
+/* SVG 묶음용 등장: g 의 기준점(cx,cy)을 중심으로 */
+function sin4(g,T,a,b,cx,cy,o){o=o||{};const d=o.d||.7,u=spr((T-a)/d),v=clamp((T-a)/(d*.6)),w=b!=null?1-sstep((T-b)/(o.od||.5)):1,k=Math.min(v,w);
+  const sc=lerp(o.s==null?.86:o.s,1,u),dy=(1-u)*(o.dy==null?40:o.dy);
+  g.setAttribute("opacity",k.toFixed(3));g.setAttribute("transform",`translate(${cx},${cy+dy}) scale(${sc}) translate(${-cx},${-cy})`);return k}
+/* 둥실(살아 있는 물체): 시드마다 다른 느린 흔들림 */
+const bob4=(T,seed,amp)=>(Math.sin(T*1.7+seed*2.1)*.6+Math.sin(T*.9+seed)*.4)*(amp||6);
+/* 세계 위 글자: lab4(층, x, y, "글**강조**", 크기, css) — 가운데 기준 */
+function lab4(parent,x,y,html,size,css){const e=E("div","l4",tx(html),Object.assign({left:x+"px",top:y+"px",fontSize:(size||44)+"px"},css||{}),parent);e._c=1;e.style.opacity=0;return e}
+/* 빛 번짐 점(보케): 느리게 떠다닌다 */
+function bokeh(parent,n,seed,box,cols){const r=rng(seed);const B=[...Array(n)].map(()=>{const sz=20+r()*70,c=cols[Math.floor(r()*cols.length)];
+    const e=E("div","bk",null,{width:sz+"px",height:sz+"px",background:`radial-gradient(circle,${c} 0%,${c}00 70%)`,opacity:.15+r()*.35},parent);
+    return {e,x:box[0]+r()*box[2],y:box[1]+r()*box[3],vx:(r()-.5)*14,vy:-4-r()*10,ph:r()*6,sz}});
+  return T=>B.forEach(b=>{const y=((b.y+b.vy*T-box[1])%box[3]+box[3])%box[3]+box[1];b.e.style.left=(b.x+b.vx*T+Math.sin(T*.5+b.ph)*20-b.sz/2)+"px";b.e.style.top=(y-b.sz/2)+"px"})}
+/* SVG 빛 번짐 필터: id 를 돌려준다 */
+function glowF(defs,id,sd,col){const f=S("filter",{id,x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);
+  S("feGaussianBlur",{in:"SourceGraphic",stdDeviation:sd||6,result:"b"},f);const m=S("feMerge",{},f);S("feMergeNode",{in:"b"},m);S("feMergeNode",{in:"SourceGraphic"},m);return `url(#${id})`}
+function worldInit(){if(!WORLD)return;const root=document.getElementById("world");const layers=[];
+  const mk=d=>{const e=E("div","wl",null,{width:"8000px",height:"2400px"},root);layers.push({e,d});if(d>1.05)e.style.filter="blur(7px)";return e};
+  WST={root,layers,layer:mk};WST.w=WORLD.build(WST)}
+function worldAt(T){if(!WORLD||!WST)return;WORLD.update(WST.w,T);const c=WORLD.cam(T);
+  const hx=Math.sin(T*.31)*7+Math.sin(T*.73+1)*3,hy=Math.cos(T*.27)*5+Math.sin(T*.61)*2.5,rot=Math.sin(T*.19)*.12;
+  WST.layers.forEach(L=>{const s=1+(c.s-1)*L.d,x=c.x*L.d+(1-L.d)*540,y=c.y*L.d+(1-L.d)*CAMY;
+    L.e.style.transform=`translate(${540-x*s+hx*L.d}px,${CAMY-y*s+hy*L.d}px) scale(${s}) rotate(${rot}deg)`})}
 /* ---------------- 에피소드 등록 ----------------
    EP = {no, title, hook, bgm:{seed, bpm, mood}}
    scene({id, lines:[[자막, 낭독문, 효과음?], …], build(el)→c, update(c, lt, L)})
@@ -158,8 +207,9 @@ function PLAN(){const lines=[],sfx=[];SC.forEach((s,si)=>{if(si>0)sfx.push({t:s.
 /*@@MASCOT@@*/
 /*@@EPISODE@@*/
 /* ---------------- 구동부 ---------------- */
-const V2=EP.style==="v2";if(V2)document.body.classList.add("v2");
+const V4=EP.style==="v4",V2=EP.style==="v2"||V4;if(V2)document.body.classList.add("v2");if(V4)document.body.classList.add("v4");
 layout();
+if(V4)worldInit();
 document.getElementById("tag").innerHTML=`오늘의 경제 <i>#${String(EP.no||0).padStart(3,"0")}</i>`;
 document.getElementById("hd").innerHTML=`<div class="badge">오늘의 경제 · ${String(EP.no||0).padStart(3,"0")}</div><div class="ttl">${tx(EP.title||"")}</div><div class="bar"></div>`;
 const capEl=document.querySelector("#cap .in"),progF=document.querySelector("#prog .f");
@@ -207,7 +257,7 @@ function renderAt(T){T=clamp(T,0,TOTAL-1e-3);GT=T;
       const on=lt>=a,cur=lt>=a&&lt<b,gold=!!w.querySelector("b");const pu=spr((lt-a)/.35);
       w.style.color=cur||gold&&on?"var(--gold)":on?"#fff":"rgba(255,255,255,.72)";
       w.style.transform=`scale(${on?lerp(1.12,1,clamp(pu)):1})`})}
-  if(V2)cam(s,lt);grain(T);
+  if(V4)worldAt(T);else if(V2)cam(s,lt);grain(T);
   const hd=document.getElementById("hd");hd.style.opacity=(s.noHd?0:1)*1;
   progF.style.width=(T/TOTAL*100)+"%"}
 function cam(s,lt){const c=s.cam?s.cam(lt,s.L):{x:540,y:860,s:lerp(1,1.045,lt/Math.max(1,s.dur))};

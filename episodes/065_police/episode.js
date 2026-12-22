@@ -14,7 +14,7 @@ Object.assign(EP, {no: 65, style: "v2", title: "경찰이 늘면 범죄가 줄�
           title: "Using Electoral Cycles in Police Hiring to Estimate the Effect of Police on Crime",
           ko: "선거 주기의 경찰 채용으로 경찰이 범죄에 주는 효과 추정하기", cite: "87(3): 270–290", url: "https://ideas.repec.org/a/aea/aecrev/v87y1997i3p270-90.html"},
   yt: {title: "경찰이 늘면 범죄가 줄까? 선거철 경찰 채용 실험 #경제 #shorts",
-       desc: "경찰이 많은 도시는 범죄도 많다. 그렇다고 경찰이 범죄를 부르는 걸까? 범죄가 많아서 경찰을 늘렸을 수도 있다. 레빗은 범죄와 상관없이 경찰이 늘어나는 때를 찾았다. 시장·주지사 선거가 있는 해에 경찰 증원이 몰린다는 것이다. 1970~1992년 미국 큰 도시들에서 선거 때문에 늘어난 경찰만 골라 보니, 강력 범죄가 크게 줄었고 재산 범죄는 덜 줄었다. 다만 선거로 늘어난 경찰이 많지 않아 추정은 흐릿했다. 2002년 맥크레리는 프로그램의 가중치 오류를 찾아냈고, 바르게 고치면 원래 결론이 뚜렷하게 나오지 않았다. 레빗은 같은 호의 답변에서 오류를 인정하고, 소방관 수를 이용한 새 방법 등으로 경찰이 범죄를 크게 줄인다는 결과를 다시 내놓았다. 좋은 아이디어(도구 변수)는 남았고, 숫자는 검증을 거친다. (그래프는 개념 그림이다.)",
+       desc: "경찰이 많은 도시는 범죄도 많다. 그렇다고 경찰이 범죄를 부르는 걸까? 범죄가 많아서 경찰을 늘렸을 수도 있다. 레빗은 범죄와 상관없이 경찰이 늘어나는 때를 찾았다. 시장·주지사 선거가 있는 해에 경찰 증원이 몰린다는 것이다. 1970~1992년 미국 큰 도시들에서 선거 때문에 늘어난 경찰만 골라 보니, 강력 범죄가 크게 줄었고 재산 범죄는 덜 줄었다. 다만 선거로 늘어난 경찰이 많지 않아 추정은 흐릿했다. 2002년 맥크레리는 프로그램의 가중치 오류를 찾아냈고, 바르게 고치면 원래 결론이 뚜렷하게 나오지 않았다. 레빗은 같은 호의 답변에서 오류를 인정하고, 선거 대신 소방관 수를 도구로 쓰는 등 새 방법으로 경찰이 범죄를 크게 줄인다는 결과를 다시 내놓았다. 좋은 아이디어(도구 변수)는 남았고, 숫자는 검증을 거친다. (그래프는 개념 그림이다.)",
        tags: ["경제", "계량경제학", "도구변수", "범죄", "레빗", "shorts"]}});
 
 const GOLD = "#f2c14e", BLUE = "#5ab0ff", TEAL = "#6fcfb7", CORAL = "#ff8a65", RED = "#e85d5d", GREEN = "#5fd38a", GRAY = "#8fa0b8";
@@ -91,10 +91,10 @@ function gWorld(el) {
   w.c1a = ST(g, R + 230, 720, "프로그램 가중치 오류", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
   w.c1b = ST(g, R + 230, 770, "고치면: 결론이 흐려짐", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
   w.warn = img(w.layer, "warning", R + 330, 520, 80); w.warn.style.opacity = 0;
-  w.c2 = img(w.layer, "fire", R + 790, 600, 150); w.c2.style.opacity = 0;
+  w.c2 = img(w.layer, "firefighter", R + 790, 600, 150); w.c2.style.opacity = 0;
   w.c2t = ST(g, R + 790, 650, "레빗의 답변", {"font-size": 32, "font-weight": 900, fill: TEAL, opacity: 0, ...halo});
-  w.c2a = ST(g, R + 790, 720, "오류 인정 + 소방관 수로", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
-  w.c2b = ST(g, R + 790, 770, "다시: 경찰 ↑ → 범죄 ↓", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
+  w.c2a = ST(g, R + 790, 720, "도구: 소방관 ↑ → 경찰 ↑", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
+  w.c2b = ST(g, R + 790, 770, "결과: 경찰 ↑ → 범죄 ↓", {"font-size": 30, "font-weight": 800, fill: "#fff", opacity: 0, ...halo});
   S("line", {x1: R + 540, y1: 430, x2: R + 540, y2: 880, stroke: "#4a5a74", "stroke-width": 3, "stroke-dasharray": "6 8"}, g);
   w.less = ST(g, R + 540, 960, "", {"font-size": 34, "font-weight": 900, fill: GOLD, ...halo});
   // 앞쪽(흐린) 가로등: 시차
@@ -118,9 +118,9 @@ function gWorld(el) {
   w.resS = (lt, t0, t1, tC) => {w.res.forEach((b, i) => {const tb = i ? t1 : t0; const h = b.h * ease((lt - tb) / .8); b.bar.setAttribute("height", h);
       b.lab.setAttribute("opacity", P(lt, tb, .3)); b.val.setAttribute("x", b.x + 150); b.val.setAttribute("y", by0 + h * .5 + 14); b.val.setAttribute("opacity", P(lt, tb + .6, .3)); b.err.setAttribute("opacity", P(lt, tC, .3))});
     w.cav.textContent = lt > tC ? "다만 선거로 늘어난 경찰이 적어, 추정이 흐릿했다" : ""};
-  w.rebut = (lt, t0, t1, t2, tL) => {w.c1.style.opacity = P(lt, t0, .3); w.c1t.setAttribute("opacity", P(lt, t0, .3)); w.warn.style.opacity = P(lt, t0 + .4, .3);
+  w.rebut = (lt, t0, t1, t2, tL, t3, t4) => {if (t3 == null) {t3 = t2 + .5; t4 = t2 + 1.2}w.c1.style.opacity = P(lt, t0, .3); w.c1t.setAttribute("opacity", P(lt, t0, .3)); w.warn.style.opacity = P(lt, t0 + .4, .3);
     w.c1a.setAttribute("opacity", P(lt, t0 + .5, .3)); w.c1b.setAttribute("opacity", P(lt, t1, .3));
-    w.c2.style.opacity = P(lt, t2, .3); w.c2t.setAttribute("opacity", P(lt, t2, .3)); w.c2a.setAttribute("opacity", P(lt, t2 + .5, .3)); w.c2b.setAttribute("opacity", P(lt, t2 + 1.2, .3));
+    w.c2.style.opacity = P(lt, t2, .3); w.c2t.setAttribute("opacity", P(lt, t2, .3)); w.c2a.setAttribute("opacity", P(lt, t3, .3)); w.c2b.setAttribute("opacity", P(lt, t4, .3));
     w.less.textContent = lt > tL ? "아이디어는 남고, 숫자는 검증을 거친다" : ""};
   w.chick(-99, 99, 99, 99, 99); w.elec(-99, 99, 99, 99); w.ivS(-99, 99, 99, 99, 99); w.resS(-99, 99, 99, 99); w.rebut(-99, 99, 99, 99, 99);
   return w;
@@ -221,8 +221,10 @@ scene({id: "result", lines: [
 scene({id: "rebut", lines: [
   ["2002년, **맥크레리**가 프로그램 오류를 찾았다", "그런데 이천이 년, 맥크레리라는 경제학자가, 레빗 교수의 계산 프로그램에서 가중치 오류를 찾아냈습니다.", "whoosh@0.1"],
   ["바르게 고치면 결론이 **뚜렷하지 않았다**", "바르게 고치면, 원래 결론이 뚜렷하게 나오지 않았죠.", "pop"],
-  ["레빗: 오류 **인정**, 소방관 수로 다시 분석", "레빗 교수는, 같은 학술지의 답변 글에서, 오류를 인정하고, 소방관의 숫자를 이용한 새 방법으로, 다시 분석했습니다."],
-  ["결과: 경찰이 범죄를 **크게 줄인다**", "그 결과는, 경찰이 범죄를 크게 줄인다는 것이었습니다.", "ding"]],
+  ["레빗: 오류를 **인정**하고 다시 분석", "레빗 교수는, 같은 학술지의 답변 글에서, 오류를 인정하고, 다시 분석했습니다."],
+  ["이번엔 선거 대신 **소방관 수**를 도구로", "이번에는 선거 대신, 소방관의 숫자를 도구로 썼습니다.", "pop"],
+  ["소방관 수: 경찰과 **함께 움직이고**, 범죄와는 무관", "소방관 수는 경찰 수와 함께 움직이지만, 범죄에는 직접 영향을 주지 않는다고 본 거죠."],
+  ["결과: 경찰이 범죄를 **크게 줄인다**", "그렇게 다시 계산해 보니, 경찰이 범죄를 크게 줄인다는 결과가 나왔습니다.", "ding"]],
   build(el, hud) {
     const c = {w: gWorld(el)};
     c.o = host(hud, "owl", {x: 120, y: 1290, s: .55});
@@ -230,8 +232,8 @@ scene({id: "rebut", lines: [
   },
   cam(lt) {return {x: 540, y: 780, s: 1.02}},
   update(c, lt, L) {
-    const w = c.w; w.resS(lt, -9, -9, -9); w.pan(whip(lt, 0, 3240, 4320, .9)); w.rebut(lt, .9, L[1] + .2, L[2] + .2, 99);
-    c.o.up(lt, {mood: lt > L[3] ? "happy" : lt > L[1] ? "surprised" : "normal", look: [.7, -.6]});
+    const w = c.w; w.resS(lt, -9, -9, -9); w.pan(whip(lt, 0, 3240, 4320, .9)); w.rebut(lt, .9, L[1] + .2, L[2] + .2, 99, L[3] + .3, L[5] + .2);
+    c.o.up(lt, {mood: lt > L[5] ? "happy" : lt > L[1] ? "surprised" : "normal", look: [.7, -.6]});
   }
 });
 
