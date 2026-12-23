@@ -75,7 +75,7 @@
 | 64 | Duflo & Saez (2003) "The Role of Information and Social Interactions in Retirement Plan Decisions: Evidence from a Randomized Experiment", *QJE* | 20달러 쿠폰이 동료의 연금 가입까지 바꿨다? | 설명회 초대와 같은 부서 동료의 가입 | 완료 (064, 2026-12-21) |
 | 65 | Levitt (1997) "Using Electoral Cycles in Police Hiring to Estimate the Effect of Police on Crime", *AER* | 경찰이 늘면 범죄가 줄까, 범죄가 많아서 경찰이 늘까? | 선거 직전 경찰 채용 증가를 이용한 인과 추정 | 완료 (065, 2026-12-22) |
 | 66 | Fryer & Levitt (2004) "The Causes and Consequences of Distinctively Black Names", *QJE* | 이름이 인생을 바꿀까? | 이름은 가정환경의 신호일 뿐, 이후 성과와의 직접 관계는 약함 | 완료 (066, 2026-12-23) |
-| 67 | Ariely, Gneezy, Loewenstein & Mazar (2009) "Large Stakes and Big Mistakes", *REStud* | 상여금을 크게 주면 일을 더 잘할까? | 아주 큰 보상에서 오히려 성과 하락(인도 실험) | 대기 |
+| 67 | Ariely, Gneezy, Loewenstein & Mazar (2009) "Large Stakes and Big Mistakes", *REStud* | 상여금을 크게 주면 일을 더 잘할까? | 아주 큰 보상에서 오히려 성과 하락(인도 실험) | 완료 (067, 2026-12-24) |
 | 68 | Charness & Gneezy (2009) "Incentives to Exercise", *Econometrica* | 운동하면 돈을 주면 습관이 생길까? | 보상 기간이 끝난 뒤에도 운동 횟수 유지 | 대기 |
 | 69 | Allcott (2011) "Social Norms and Energy Conservation", *Journal of Public Economics* | 이웃과 비교한 전기 요금 고지서가 전기를 아낄까? | 이웃 비교 고지서로 소비 감소 | 대기 |
 | 70 | Jensen (2010) "The (Perceived) Returns to Education and the Demand for Schooling", *QJE* | 공부의 대가를 알려 주기만 해도 학교를 더 다닐까? | 도미니카 공화국: 실제 학력 수익을 알려 준 학생이 학교를 더 오래 다님 | 대기 |
