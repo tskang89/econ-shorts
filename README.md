@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 68편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 69편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -76,3 +76,4 @@
 | 66 | [이름이 인생을 바꿀까](https://tskang89.github.io/econ-shorts/#066_names) | Roland G. Fryer Jr., Steven D. Levitt (2004), *Quarterly Journal of Economics* |
 | 67 | [상여금을 크게 주면](https://tskang89.github.io/econ-shorts/#067_stakes) | Dan Ariely, Uri Gneezy, George Loewenstein, Nina Mazar (2009), *Review of Economic Studies* |
 | 68 | [운동하면 돈을 준다면](https://tskang89.github.io/econ-shorts/#068_exercise) | Gary Charness, Uri Gneezy (2009), *Econometrica* |
+| 69 | [이웃과 비교한 전기 고지서](https://tskang89.github.io/econ-shorts/#069_energy) | Hunt Allcott (2011), *Journal of Public Economics* |
