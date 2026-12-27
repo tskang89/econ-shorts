@@ -79,7 +79,7 @@
 | 68 | Charness & Gneezy (2009) "Incentives to Exercise", *Econometrica* | 운동하면 돈을 주면 습관이 생길까? | 보상 기간이 끝난 뒤에도 운동 횟수 유지 | 완료 (068, 2026-12-25) |
 | 69 | Allcott (2011) "Social Norms and Energy Conservation", *Journal of Public Economics* | 이웃과 비교한 전기 요금 고지서가 전기를 아낄까? | 이웃 비교 고지서로 소비 감소 | 완료 (069, 2026-12-26) |
 | 70 | Jensen (2010) "The (Perceived) Returns to Education and the Demand for Schooling", *QJE* | 공부의 대가를 알려 주기만 해도 학교를 더 다닐까? | 도미니카 공화국: 실제 학력 수익을 알려 준 학생이 학교를 더 오래 다님 | 완료 (070, 2026-12-27) |
-| 71 | Hastings & Shapiro (2013) "Fungibility and Consumer Choice: Evidence from Commodity Price Shocks", *QJE* | 기름값이 내리면 비싼 휘발유를 넣을까? | 휘발유 값이 떨어지자 고급 휘발유로 바꾸는 비율이 소득 효과보다 훨씬 큼(심리적 회계) | 대기 |
+| 71 | Hastings & Shapiro (2013) "Fungibility and Consumer Choice: Evidence from Commodity Price Shocks", *QJE* | 기름값이 내리면 비싼 휘발유를 넣을까? | 휘발유 값이 떨어지자 고급 휘발유로 바꾸는 비율이 소득 효과보다 훨씬 큼(심리적 회계) | 완료 (071, 2026-12-28) |
 | 72 | Abeler, Falk, Goette & Huffman (2011) "Reference Points and Effort Provision", *AER* | 기대한 만큼에서 일을 멈출까? | 실험실 과제: 기대 수입(기준점) 근처에서 일을 그만두는 사람이 몰림 | 대기 |
 | 73 | DellaVigna & Pope (2018) "What Motivates Effort? Evidence and Expert Forecasts", *REStud* | 돈 말고 무엇이 사람을 움직일까? | 온라인 실험 18가지 보상 조건 비교, 전문가 예측과 대조 | 대기 |
 | 74 | Thornton (2008) "The Demand for, and Impact of, Learning HIV Status", *AER* | 아주 작은 돈이 검사 결과를 보러 가게 할까? | 말라위: 소액 현금을 주자 HIV 검사 결과를 확인하러 가는 비율이 크게 오름 | 대기 |
