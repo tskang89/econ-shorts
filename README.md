@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 71편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 72편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -79,3 +79,4 @@
 | 69 | [이웃과 비교한 전기 고지서](https://tskang89.github.io/econ-shorts/#069_energy) | Hunt Allcott (2011), *Journal of Public Economics* |
 | 70 | [공부의 대가를 알려 주면](https://tskang89.github.io/econ-shorts/#070_returns) | Robert Jensen (2010), *Quarterly Journal of Economics* |
 | 71 | [기름값 통장](https://tskang89.github.io/econ-shorts/#071_gas) | Justine Hastings · Jesse Shapiro (2013), *Quarterly Journal of Economics* |
+| 72 | [돈 말고 무엇이 움직일까](https://tskang89.github.io/econ-shorts/#072_effort) | Stefano DellaVigna · Devin Pope (2018), *Review of Economic Studies* |
