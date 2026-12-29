@@ -60,6 +60,26 @@ body.v2 #prog{top:auto;bottom:0;height:8px;z-index:6}
 body.v2 #grain,body.v2 #vig{display:block}
 .kin .w{display:inline-block;margin:0 .1em}
 img.ic{position:absolute;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35));transform-origin:50% 100%}
+/* ===== v5 스타일 (EP.style="v5"): 실사풍 장면 그림 + 느린 카메라 + 흰 박스 자막 + 초록 강조 제목 ===== */
+body.v5 #cap{top:1560px;left:50px;right:50px}
+body.v5 #cap .in{background:#fff;color:#14213d;border:4px solid #1d3b8a;border-radius:12px;padding:12px 30px;font-size:56px;font-weight:800;
+  line-height:1.3;text-shadow:none;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+body.v5 #cap .w{margin:0 .08em}
+body.v5 #cap b{color:#0a8f5c}
+body.v5 .kin{color:#fff;font-weight:900;letter-spacing:-.02em;
+  text-shadow:0 0 2px #000,4px 4px 0 #000,-3px -3px 0 #000,3px -3px 0 #000,-3px 3px 0 #000,0 10px 24px rgba(0,0,0,.6)}
+body.v5 .kin b{background:#1fbf75;color:#fff;padding:0 .14em;border-radius:10px;box-shadow:0 6px 0 rgba(0,0,0,.45)}
+body.v5 #grain{opacity:.08}
+img.bg5{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 50%}
+.big5{position:absolute;font-weight:900;letter-spacing:-.03em;white-space:nowrap;transform-origin:50% 50%;
+  background:linear-gradient(180deg,#fffbe8 0%,#f6d36b 38%,#b9862a 62%,#fff1b8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 4px 0 #6b4a12) drop-shadow(0 10px 0 #3a2808) drop-shadow(0 22px 26px rgba(0,0,0,.65))}
+.big5.cool{background:linear-gradient(180deg,#ffffff 0%,#cfe6ff 40%,#5b8fd6 64%,#e8f3ff 100%);-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 4px 0 #1d3b6a) drop-shadow(0 10px 0 #0e2040) drop-shadow(0 22px 26px rgba(0,0,0,.65))}
+.big5.red{background:linear-gradient(180deg,#fff0ec 0%,#ff9a85 40%,#c2412b 64%,#ffd6cc 100%);-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 4px 0 #6a1d12) drop-shadow(0 10px 0 #3a0e08) drop-shadow(0 22px 26px rgba(0,0,0,.65))}
+.pill5{position:absolute;padding:8px 22px;border:3px solid rgba(255,255,255,.85);border-radius:12px;background:rgba(10,20,40,.55);
+  color:#fff;font-size:40px;font-weight:800;white-space:nowrap;transform:translateX(-50%)}
 /* ===== v4 스타일 (EP.style="v4"): 한 세계 + 연속 카메라 + 자연스러운 등장 ===== */
 #world{position:absolute;left:0;top:0;width:1080px;height:1920px;display:none}
 body.v4 #world{display:block}
@@ -150,6 +170,16 @@ function paperCard(el,y,p){p=p||EP.paper;const c=A(el,90,y,`<div style="display:
 /* 수치가 올라가는 카운터 */
 function countTo(el,lt,a,from,to,fmt,d){el.textContent=fmt(lerp(from,to,ease((lt-a)/(d||.8))))}
 
+/* ===== v5 도우미 =====
+   bg5(el, "img:이름")  장면 그림(1080×1920)을 깐다. kb5(e, lt, dur, {z:[1.04,1.16], x:[0,-30], y:[0,20]}) 로 천천히 확대·이동.
+   big5(el, x, y, "5조", 220, "cool")  입체 금속 숫자(가운데 기준). pill5(el, x, y, "2026년 기준")  테두리 꼬리표. */
+function bg5(el,name){const e=E("img","bg5",null,null,el);e.src=ASSETS[name]||"";return e}
+function kb5(e,lt,dur,o){o=o||{};const k=ease(clamp(lt/(dur||6))*.999),z=o.z||[1.04,1.14],x=o.x||[0,0],y=o.y||[0,0];
+  e.style.transform=`translate(${lerp(x[0],x[1],k)}px,${lerp(y[0],y[1],k)}px) scale(${lerp(z[0],z[1],k)})`}
+function big5(el,x,y,t,size,tone){const e=E("div","big5"+(tone?" "+tone:""),t,{left:x+"px",top:y+"px",fontSize:size+"px"},el);
+  e.style.transform="translate(-50%,-50%)";e._x=x;e._y=y;return e}
+function big5At(e,s,op,ry){e.style.opacity=op;e.style.transform=`translate(-50%,-50%) perspective(900px) rotateY(${ry||0}deg) scale(${s})`}
+function pill5(el,x,y,t){return E("div","pill5",t,{left:x+"px",top:y+"px",opacity:0},el)}
 /* ===== v4 도우미 =====
    world({build(layer)→w, update(w,T), cam(T)→{x,y,s}}) 로 영상 전체가 쓰는 세계를 하나 만든다(장면이 바뀌어도 이어진다).
    층: w.layer(d) 로 깊이 d 인 층을 얻는다(1=주무대, <1 먼 배경, >1 앞쪽 흐린 물체). 카메라는 세계 좌표 (x,y)를 화면 (540,CAMY)에 둔다.
@@ -207,7 +237,7 @@ function PLAN(){const lines=[],sfx=[];SC.forEach((s,si)=>{if(si>0)sfx.push({t:s.
 /*@@MASCOT@@*/
 /*@@EPISODE@@*/
 /* ---------------- 구동부 ---------------- */
-const V4=EP.style==="v4",V2=EP.style==="v2"||V4;if(V2)document.body.classList.add("v2");if(V4)document.body.classList.add("v4");
+const V5=EP.style==="v5",V4=EP.style==="v4",V2=EP.style==="v2"||V4||V5;if(V2)document.body.classList.add("v2");if(V4)document.body.classList.add("v4");if(V5)document.body.classList.add("v5");
 layout();
 if(V4)worldInit();
 document.getElementById("tag").innerHTML=`오늘의 경제 <i>#${String(EP.no||0).padStart(3,"0")}</i>`;
@@ -255,6 +285,7 @@ function renderAt(T){T=clamp(T,0,TOTAL-1e-3);GT=T;
     const v0=s.L[ci]+VLEAD,v1=s.L[ci]+tot-VGAP,len=capW.map(w=>Math.max(1,w.textContent.length)),sum=len.reduce((a,b)=>a+b,0);let acc=0;
     capW.forEach((w,k)=>{const a=v0+(v1-v0)*acc/sum,b=v0+(v1-v0)*(acc+len[k])/sum;acc+=len[k];
       const on=lt>=a,cur=lt>=a&&lt<b,gold=!!w.querySelector("b");const pu=spr((lt-a)/.35);
+      if(V5){w.style.color=gold?"#0a8f5c":"#14213d";w.style.transform="none";return}
       w.style.color=cur||gold&&on?"var(--gold)":on?"#fff":"rgba(255,255,255,.72)";
       w.style.transform=`scale(${on?lerp(1.12,1,clamp(pu)):1})`})}
   if(V4)worldAt(T);else if(V2)cam(s,lt);grain(T);

@@ -32,9 +32,14 @@ def build(ep_js, out, timing=None, audio_url=None, env=None):
     src_ep = open(ep_js, encoding="utf-8").read()
     adir = os.path.join(ROOT, "assets", "fluent")
     used = {f[:-4]: os.path.join(adir, f) for f in os.listdir(adir) if f.endswith(".png") and '"%s"' % f[:-4] in src_ep}
-    if used:
+    idir = os.path.join(os.path.dirname(os.path.abspath(ep_js)), "img")   # v5: 장면 그림 (episodes/NNN/img/*.jpg → "img:이름")
+    pics = {}
+    if os.path.isdir(idir):
+        pics = {"img:" + f.rsplit(".", 1)[0]: "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(idir, f), "rb").read()).decode()
+                for f in sorted(os.listdir(idir)) if f.lower().endswith((".jpg", ".jpeg")) and '"img:%s"' % f.rsplit(".", 1)[0] in src_ep}
+    if used or pics:
         src_ep = "const ASSET_DATA=" + json.dumps({k: "data:image/png;base64," + base64.b64encode(open(v, "rb").read()).decode()
-                                                  for k, v in used.items()}) + ";\n" + src_ep
+                                                  for k, v in used.items()} | pics) + ";\n" + src_ep
     if env is not None:
         src_ep = "const VOICE_ENV=" + json.dumps(env, separators=(",", ":")) + ";\n" + src_ep
     if timing:
