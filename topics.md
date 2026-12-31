@@ -84,7 +84,7 @@
 | 73 | DellaVigna & Pope (2018) "What Motivates Effort? Evidence and Expert Forecasts", *REStud* | 돈 말고 무엇이 사람을 움직일까? | 온라인 실험 18가지 보상 조건 비교, 전문가 예측과 대조 | 완료 (072, 2026-12-29) |
 | 74 | Thornton (2008) "The Demand for, and Impact of, Learning HIV Status", *AER* | 아주 작은 돈이 검사 결과를 보러 가게 할까? | 말라위: 소액 현금을 주자 HIV 검사 결과를 확인하러 가는 비율이 크게 오름 | 완료 (073, 2026-12-30) |
 | 75 | Cohen & Dupas (2010) "Free Distribution or Cost-Sharing? Evidence from a Randomized Malaria Prevention Experiment", *QJE* | 모기장은 공짜로 줘야 할까, 돈을 받아야 할까? | 케냐: 가격을 올리자 수요가 크게 줄고, 돈을 냈다고 더 잘 쓰지는 않음 | 완료 (074, 2026-12-31) |
-| 76 | Alesina, Giuliano & Nunn (2013) "On the Origins of Gender Roles: Women and the Plough", *QJE* | 쟁기가 여성의 역할을 정했을까? | 쟁기 농사 전통이 있던 사회일수록 오늘날 여성 노동 참여가 낮고 성 역할 인식이 보수적 | 대기 |
+| 76 | Alesina, Giuliano & Nunn (2013) "On the Origins of Gender Roles: Women and the Plough", *QJE* | 쟁기가 여성의 역할을 정했을까? | 쟁기 농사 전통이 있던 사회일수록 오늘날 여성 노동 참여가 낮고 성 역할 인식이 보수적 | 완료 (075, 2027-01-01) |
 | 77 | Bursztyn, González & Yanagizawa-Drott (2020) "Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia", *AER* | 남들도 찬성한다는 걸 알면 생각이 바뀔까? | 사우디 남성들이 다른 남성의 찬성 비율을 과소평가, 바로잡아 주자 아내 구직 지원이 늘어남 | 대기 |
 | 78 | Kremer & Miguel (2004) "Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities", *Econometrica* | 구충제가 학교 출석을 늘릴까? | 케냐: 학교 단위 구충 치료가 결석을 줄이고, 치료받지 않은 이웃 아이에게도 효과가 번짐 | 대기 |
 | 79 | Ashraf, Karlan & Yin (2006) "Tying Odysseus to the Mast: Evidence from a Commitment Savings Product in the Philippines", *QJE* | 스스로 묶는 저축 통장이 저축을 늘릴까? | 필리핀: 목표 전까지 못 찾는 약정 저축 상품을 고른 사람들의 저축이 늘어남 | 대기 |
