@@ -2,7 +2,7 @@
 
 **웹사이트: https://tskang89.github.io/econ-shorts/**
 
-유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 74편.
+유명한 경제학 논문 하나를 세로 영상 한 편(모션 그래픽 + 한국어 음성)으로 풀어 설명하는 시리즈입니다. 지금까지 75편.
 
 - `videos/` 영상 · `posters/` 썸네일 · `descriptions/` 편별 설명문
 
@@ -82,3 +82,4 @@
 | 72 | [돈 말고 무엇이 움직일까](https://tskang89.github.io/econ-shorts/#072_effort) | Stefano DellaVigna · Devin Pope (2018), *Review of Economic Studies* |
 | 73 | [작은 돈과 HIV 검사 결과](https://tskang89.github.io/econ-shorts/#073_hiv) | Rebecca L. Thornton (2008), *American Economic Review* |
 | 74 | [모기장, 공짜냐 유료냐](https://tskang89.github.io/econ-shorts/#074_nets) | Jessica Cohen · Pascaline Dupas (2010), *Quarterly Journal of Economics* |
+| 75 | [쟁기와 여성의 역할](https://tskang89.github.io/econ-shorts/#075_plough) | Alberto Alesina · Paola Giuliano · Nathan Nunn (2013), *Quarterly Journal of Economics* |
