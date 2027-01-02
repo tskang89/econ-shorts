@@ -85,7 +85,10 @@
 | 74 | Thornton (2008) "The Demand for, and Impact of, Learning HIV Status", *AER* | 아주 작은 돈이 검사 결과를 보러 가게 할까? | 말라위: 소액 현금을 주자 HIV 검사 결과를 확인하러 가는 비율이 크게 오름 | 완료 (073, 2026-12-30) |
 | 75 | Cohen & Dupas (2010) "Free Distribution or Cost-Sharing? Evidence from a Randomized Malaria Prevention Experiment", *QJE* | 모기장은 공짜로 줘야 할까, 돈을 받아야 할까? | 케냐: 가격을 올리자 수요가 크게 줄고, 돈을 냈다고 더 잘 쓰지는 않음 | 완료 (074, 2026-12-31) |
 | 76 | Alesina, Giuliano & Nunn (2013) "On the Origins of Gender Roles: Women and the Plough", *QJE* | 쟁기가 여성의 역할을 정했을까? | 쟁기 농사 전통이 있던 사회일수록 오늘날 여성 노동 참여가 낮고 성 역할 인식이 보수적 | 완료 (075, 2027-01-01) |
-| 77 | Bursztyn, González & Yanagizawa-Drott (2020) "Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia", *AER* | 남들도 찬성한다는 걸 알면 생각이 바뀔까? | 사우디 남성들이 다른 남성의 찬성 비율을 과소평가, 바로잡아 주자 아내 구직 지원이 늘어남 | 대기 |
+| 77 | Bursztyn, González & Yanagizawa-Drott (2020) "Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia", *AER* | 남들도 찬성한다는 걸 알면 생각이 바뀔까? | 사우디 남성들이 다른 남성의 찬성 비율을 과소평가, 바로잡아 주자 아내 구직 지원이 늘어남 | 완료 (076, 2027-01-02) |
 | 78 | Kremer & Miguel (2004) "Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities", *Econometrica* | 구충제가 학교 출석을 늘릴까? | 케냐: 학교 단위 구충 치료가 결석을 줄이고, 치료받지 않은 이웃 아이에게도 효과가 번짐 | 대기 |
 | 79 | Ashraf, Karlan & Yin (2006) "Tying Odysseus to the Mast: Evidence from a Commitment Savings Product in the Philippines", *QJE* | 스스로 묶는 저축 통장이 저축을 늘릴까? | 필리핀: 목표 전까지 못 찾는 약정 저축 상품을 고른 사람들의 저축이 늘어남 | 대기 |
 | 80 | Dupas & Robinson (2013) "Savings Constraints and Microenterprise Development: Evidence from a Field Experiment in Kenya", *AEJ: Applied* | 이자 없는 통장만 줘도 가난한 상인이 저축할까? | 케냐: 이자 없는 계좌를 열어 준 여성 상인들의 저축과 사업 투자가 늘어남 | 대기 |
+| 81 | Angrist & Lavy (1999) "Using Maimonides' Rule to Estimate the Effect of Class Size on Scholastic Achievement", *QJE* | 반 인원을 줄이면 성적이 오를까? | 이스라엘: 한 반 40명 상한 규칙 때문에 생긴 반 크기 차이로 보니, 작은 반의 성적이 더 높음 | 대기 |
+| 82 | Haushofer & Shapiro (2016) "The Short-term Impact of Unconditional Cash Transfers to the Poor: Experimental Evidence from Kenya", *QJE* | 가난한 가정에 조건 없이 현금을 주면? | 케냐: 조건 없는 현금을 받은 가정이 가축·지붕 등 자산을 늘리고 행복감도 높아짐 | 대기 |
+| 83 | Dell (2010) "The Persistent Effects of Peru's Mining Mita", *Econometrica* | 수백 년 전 강제 노동이 오늘의 가난을 만들까? | 페루: 식민지 시대 광산 강제 노역 지역 안쪽이 오늘날 소비가 더 낮고 아이 성장도 더딤 | 대기 |
